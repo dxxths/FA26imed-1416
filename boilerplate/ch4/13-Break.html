@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  13-Break
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 13-Break </h1>
+
+ <button onclick="BreakContinue()">Click Me!</button>
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function BreakContinue()
+    {
+        var a="" , i=0;
+        for (i=1;i<10;i++)
+    {
+        if (i==5)
+    {
+        continue
+    }
+    if (i==8)
+    {
+        break;
+    }
+    a=a + "This is loop number " + i + "<br>";
+    }
+    document.getElementById("p1"),innerHTML=a;
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

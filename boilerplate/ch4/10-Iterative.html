@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  10-Iterative
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 10-Iterative </h1>
+
+ <button onclick="fLoop()">Click Me</button>
+
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function fLoop()
+    {
+        var a="",i;
+        for(i=1; i<10; i++){
+            a=a + "The number is " + i + ", <br>";
+        }
+        document.getElementById("p1").innerHTML=a;
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

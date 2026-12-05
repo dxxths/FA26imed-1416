@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+    16-JSFormsV
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+
+    <script>
+    var title = "JavaScript with HTML Forms";
+
+    function showData() {
+        oPopWin = window.open("", "Window1", "toolbar=no,status=no,width=300,height=100");
+
+        message = "<ul><li><b>Name:</b>" + document.contactform.name.value + "</li>";
+        message += "<li><b>E-mail:</b>" + document.contactform.email.value + "</li>";
+        message += "<li><b>Cell No.:</b>" + document.contactform.mobile.value + "</li></ul>";
+
+        oPopWin.document.write(message);
+    }
+</script>
+ <h1 style="text-align:center;"> 16-JSFormsV </h1>
+ <form name="contactform">
+    <fieldset>
+        <legend>Contact Information</legend>
+
+        <label>Name:<br>
+            <input type="text" name="name">
+        </label><br>
+
+        <label>Email:<br>
+            <input type="text" name="email">
+        </label><br>
+
+        <label>Cell No.:<br>
+            <input type="text" name="mobile">
+        </label><br>
+
+    </fieldset>
+
+    <p>
+        <input type="BUTTON" value="Show Data" onclick="showData();">
+    </p>
+</form>
+
+ <!-- Start of your Script code -->
+ <script>
+
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

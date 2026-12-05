@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  03-Function
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> Page header </h1>
+
+    <p> Click the button to create and display two variables</p>
+    <button onclick="myVariables()">Click Me</button>
+
+    <p id="number"></p>
+    <p id="string"></p>
+    <p id="boolean"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+     function myVariables()
+     {
+        var ntotalAmount=1000;
+        var sService="Accountancy";
+        document.getElementById("number").innerHTML="Amount: "+ntotalAmount;
+        document.getElementById("string").innerHTML="Service: "+sService;
+        document.getElementById("boolean").innerHTML=(ntotalAmount == 1000);
+
+     }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

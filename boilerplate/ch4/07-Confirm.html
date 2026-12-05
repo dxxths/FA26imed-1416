@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  07-Confirm
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 07-Confirm </h1>
+
+ <button onclick="cbox()">Click me to display a confirm box</button>
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function cbox()
+    {
+        var x;
+        var r=confirm("Click on a button!");
+        if (r==true)
+    {
+        x="You Click OK!";
+    }
+    else
+    {
+        x="You Clicked Cancel!";
+    }
+    document.getElementById("p1").innerHTML=x;
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

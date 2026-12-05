@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  08-Prompt
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 08-Prompt </h1>
+
+ <button onclick="pBox()">Click me to bring it the Prompt Box</button>
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function pBox()
+    {
+        var msg;
+        var name=prompt("What is your name?", "Enter Your Name");
+        if (name!=null)
+    {
+        msg="Hello " + name + "! Welcome to the world of JS";
+        document.getElementById("p1").innerHTML=msg;
+    }
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

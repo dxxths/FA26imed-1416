@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  11-While
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 11-While </h1>
+
+ <button onclick="wLoop()">Click Me</button>
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function wLoop()
+    {
+        var a="" , i=1, c=true;
+        while (c==true)
+    {
+        a=a + "This is loop number" + i + "<br>";
+        i++
+        if (i==10)
+        {
+            c=false;
+        }
+    }
+    document.getElemetnById("p1").innerHTML=a;
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>

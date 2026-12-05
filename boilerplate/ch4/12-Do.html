@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="./main.css">
+ <title>
+  12-Do
+ </title>
+
+ <script src="./script.js"></script>
+</head>
+<body>
+ <h1 style="text-align:center;"> 12-Do </h1>
+
+ <button onclick="dwLoop()">Click Me!</button>
+ <p id="p1"></p>
+
+ <!-- Start of your Script code -->
+ <script>
+
+    function dwLoop()
+    {
+        var a="";i=1,c=true;
+        do
+        {
+            a=a + "This is loop Number " + i + "<br>";
+            i++;
+            if(i==10)
+        {
+            c=false;
+        }
+        }
+        while (c==true)
+        document.getElementById("p1").innerHTML=a;
+    }
+
+ </script>
+ <!-- End of your Script code -->
+</body>
+</html>
